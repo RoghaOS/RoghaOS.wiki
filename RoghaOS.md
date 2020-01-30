@@ -1,4 +1,4 @@
-# RoghaOS -codename Eolas
+# RoghaOS codename Eolas
 ## About
 ***
 **RoghaOS** is an **Open Source** operating system, it targets the user for its market.
